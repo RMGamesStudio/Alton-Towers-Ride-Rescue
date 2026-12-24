@@ -1,0 +1,83 @@
+ALTON TOWERS - RIDE RESCUE
+THANK YOU AND QUICK START
+
+
+Thank you for installing Alton Towers - Ride Rescue!
+
+
+HOW TO PLAY
+
+  - Start the Game from the desktop shortcut or the Start Menu.
+  - Create your mechanic profile. Pick Relaxed or Timed shift style.
+    Relaxed is the default: there are no countdowns.
+  - Watch the park map. Faults appear on real rides as alerts.
+  - Click an alert to accept the job. Then use the panel and buttons
+    to find and fix the fault, step by step.
+  - Each correct step earns XP. XP raises your rank, from Trainee to
+    Incident Lead. Higher ranks unlock bigger jobs.
+  - Each shift runs from 09:00 to 17:00. You can save and quit at any time.
+
+  Penalties: a wrong move adds a mistake. Too many mistakes, failed jobs,
+  or missed incidents add a mark. Three marks and you are fired.
+  A failed Critical incident gets you arrested. Either ends that career.
+
+
+CONTROLS
+
+  Mouse      Click buttons, panels, and alerts.
+  Hold       Hold the mouse button down on a hold button to finish it.
+  Keys       For some jobs, press the listed keys in the right order.
+  Enter      Start your career from the profile screen.
+  Esc        Open the Pause menu (save and quit, shift style, settings).
+  M          Turn sound on or off.
+
+
+ADMIN PANEL
+
+  Click ADMIN on the title screen or the park map. Enter the staff password
+  to start events, add XP, change ranks, marks, day and clock, clear open
+  jobs, or revive a career. The password is case sensitive.
+
+
+SOUND AND SETTINGS
+
+  Use the Pause menu to change the volume or switch between
+  Relaxed and Timed shift style.
+
+
+SAVE DATA
+
+  Your career save is stored on your computer in:
+  %APPDATA%\Alton Towers - Ride Rescue\profile-save.json
+  If you are arrested or fired, that career save ends. Start New Career
+  to begin again.
+
+
+CREDITS
+
+  Design, code, and content: fan project.
+  Ride photos and visuals: supplied by the project creator.
+  Alton Towers and its rides belong to Merlin Entertainments.
+  This is an unofficial fan project and is not affiliated with them.
+  Made with Electron and open source tools.
+
+
+TROUBLESHOOTING
+
+  - The Game does not open:
+    Close other copies of the Game, then try again. Restart your
+    computer and run the Game as a second test.
+  - The window is too small:
+    The Game needs a screen of at least 1120 x 700 pixels.
+    Maximise the window or raise your screen resolution.
+  - No sound:
+    Check your Windows volume mixer and the sound setting in the Pause menu.
+  - The Game is blocked by Windows SmartScreen:
+    Click More info, then Run anyway. This happens because the Game has
+    no paid publisher certificate.
+  - Strange behaviour after an update:
+    Uninstall the Game, then install it again. Your save file stays in
+    your user profile unless you remove it yourself.
+  - Need to remove the Game:
+    Use Apps and Features in Windows Settings, or the uninstaller in
+    the Game folder.

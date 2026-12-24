@@ -1,0 +1,29 @@
+ALTON TOWERS - RIDE RESCUE
+READ ME FIRST
+
+
+SYSTEM REQUIREMENTS
+
+  - Windows 10 or Windows 11 (64-bit)
+  - A desktop or laptop with a 64-bit x64 processor
+  - About 600 MB of free disk space for the installed Game
+  - A screen size of at least 1120 x 700 pixels
+  - A mouse and keyboard (a standard desktop setup)
+  - Speakers or headphones for sound
+
+
+BEFORE YOU START
+
+  - The Game is single player and works offline. No internet connection is needed.
+  - Close other programs before you install, especially other games or open Explorer windows.
+  - Close any running copy of the Game first, or the installer cannot replace its files.
+  - Save your work in other programs before you continue.
+  - Your career save is kept in your user profile and stays when you upgrade the Game.
+
+
+WHAT HAPPENS NEXT
+
+  - Click Next to choose where the Game is installed.
+  - Click Install to copy the files. This takes a short time.
+  - The Game is an unofficial fan project. It is not affiliated with
+    Alton Towers Resort or Merlin Entertainments.

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; media-src 'none'; connect-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alton Towers - Ride Rescue</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- ===================== TITLE SCREEN ===================== -->
+    <section id="screen-title" class="screen active" aria-label="Title screen">
+      <div class="title-bg">
+        <img src="../assets/images/park-map.webp" alt="" draggable="false">
+      </div>
+      <div class="title-shade"></div>
+      <div class="title-fog fog-a"></div>
+      <div class="title-fog fog-b"></div>
+      <div class="title-scan"></div>
+
+      <div class="title-top">
+        <span class="pill-unofficial">UNOFFICIAL FAN PROJECT</span>
+        <span class="title-version" id="title-version"></span>
+        <button id="btn-admin-title" class="title-admin" type="button" title="Admin panel" aria-label="Admin panel">ADMIN</button>
+      </div>
+
+      <main class="title-main">
+        <div class="title-hero">
+          <div class="title-logo-wrap">
+            <div class="title-logo-glow"></div>
+            <img class="title-logo" src="../assets/images/logo.png" alt="Alton Towers Resort logo" draggable="false">
+          </div>
+          <div class="title-kicker">PARK MAINTENANCE OPERATIONS</div>
+          <h1 class="title-name">RIDE <span>RESCUE</span></h1>
+          <p class="title-tag">Every fault has a clock. Every choice has a consequence.</p>
+
+          <div class="title-actions">
+            <button id="btn-continue" class="btn btn-primary btn-big hidden"></button>
+            <button id="btn-new" class="btn btn-primary btn-big">Start Career</button>
+            <button id="btn-howto-title" class="btn btn-ghost btn-big">How to Play</button>
+          </div>
+
+          <div id="title-savecard" class="savecard hidden"></div>
+        </div>
+
+        <aside class="title-side">
+          <div class="brief-card">
+            <div class="brief-head"><span class="brief-dot"></span>THE ROLE</div>
+            <p>You are a ride maintenance engineer at Alton Towers. Twelve featured rides. One shift clock. Faults from a loose sensor to a lift-hill fire.</p>
+            <div class="brief-rows">
+              <div><b>Respond</b><span>Click a pulse on a ride marker on the park map and accept the job.</span></div>
+              <div><b>Repair</b><span>Work through every step: read panels, isolate power, bleed pressure, reset systems.</span></div>
+              <div><b>Rank up</b><span>Earn XP to unlock heavier incidents. At Incident Lead you answer the calls that need 999.</span></div>
+              <div><b>Your pace</b><span>Relaxed shifts have no countdowns. Timed shifts add deadlines, speed bonuses and missed-job penalties.</span></div>
+              <div><b>Survive</b><span>Three penalty marks and you are fired. Fail a critical incident and you are arrested. Either way, the career is over.</span></div>
+            </div>
+          </div>
+          <div class="title-areas">
+            <span>FORBIDDEN VALLEY</span><span>X-SECTOR</span><span>DARK FOREST</span><span>MUTINY BAY</span><span>KATANGA CANYON</span><span>GLOOMY WOOD</span>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="title-foot">
+        <span>Unofficial fan-made game. Not affiliated with or endorsed by Alton Towers Resort, Merlin Entertainments or the ride manufacturers. Ride names, logos and images belong to their owners.</span>
+        <span class="title-foot-right">Sound is generated live. Progress saves on this PC.</span>
+      </footer>
+    </section>
+
+    <!-- ===================== GAME SCREEN ===================== -->
+    <section id="screen-game" class="screen" aria-label="Park map">
+      <header id="hud">
+        <div class="hud-left">
+          <img class="hud-logo" src="../assets/images/logo.png" alt="" draggable="false">
+          <div class="hud-title">
+            <div class="hud-title-main">RIDE RESCUE</div>
+            <div class="hud-day" id="hud-day">DAY 1</div>
+          </div>
+          <div class="hud-clock" title="Shift clock: 09:00 to 17:00">
+            <span class="hud-clock-time" id="hud-clock">09:00</span>
+            <div class="clock-wrap">
+              <div class="clock-bar"><i id="hud-clock-fill"></i></div>
+              <span class="clock-sub" id="hud-clock-sub">SHIFT 09:00 – 17:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-mid">
+          <div class="rank-badge" id="hud-rank-badge"><span id="hud-rank-num">1</span></div>
+          <div class="rank-info">
+            <div class="rank-line">
+              <span class="rank-label">RANK</span>
+              <span class="rank-name" id="hud-rank-name">Trainee</span>
+              <span class="rank-xp" id="hud-xp-text">0 / 150 XP</span>
+            </div>
+            <div class="xp-bar"><i id="hud-xp-fill"></i></div>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <div class="marks" id="hud-marks" title="Penalty marks. Three marks and you are fired."></div>
+          <button id="btn-admin" class="icon-btn" title="Admin panel" aria-label="Admin panel">ADMIN</button>
+          <button id="btn-sound" class="icon-btn" title="Sound on / off" aria-label="Sound on or off">SOUND</button>
+          <button id="btn-pause" class="icon-btn" title="Pause (Esc)" aria-label="Pause">PAUSE</button>
+        </div>
+      </header>
+
+      <div id="stage">
+        <div id="map-wrap">
+          <img id="map-img" src="../assets/images/park-map.webp" alt="Alton Towers park map" draggable="false">
+          <div id="map-vignette"></div>
+          <div id="tint-morning" class="tint"></div>
+          <div id="tint-evening" class="tint"></div>
+          <canvas id="fx-canvas"></canvas>
+          <div id="markers"></div>
+        </div>
+      </div>
+
+      <div id="map-legend">
+        <span><i class="dot dot-green"></i>Running</span>
+        <span><i class="dot dot-amber"></i>Fault</span>
+        <span><i class="dot dot-blue"></i>You are on it</span>
+        <span><i class="dot dot-red"></i>Critical</span>
+        <span><i class="dot dot-gray"></i>Out of rank</span>
+      </div>
+
+      <div id="job-board" class="hidden" aria-label="Open incidents"></div>
+      <div id="alert-stack" aria-live="polite"></div>
+
+      <aside id="side-panel" class="closed" aria-live="polite"></aside>
+
+      <footer id="radio-bar">
+        <div class="radio-label"><span class="radio-dot"></span>PARK RADIO · OPS</div>
+        <div id="radio-log"></div>
+        <div class="radio-time" id="radio-time">09:00</div>
+      </footer>
+    </section>
+
+    <div id="modal-root"></div>
+    <div id="update-bar" class="hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/incidents-1.js"></script>
+  <script src="js/incidents-2.js"></script>
+  <script src="js/incidents-3.js"></script>
+  <script src="js/incidents-4.js"></script>
+  <script src="js/incidents-5.js"></script>
+  <script src="js/incidents-6.js"></script>
+  <script src="js/incidents-7.js"></script>
+  <script src="js/incidents-8.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/save.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/updater.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+{
+  "name": "alton-towers-ride-rescue",
+  "productName": "Alton Towers - Ride Rescue",
+  "version": "1.0.0",
+  "description": "Alton Towers maintenance game: fix rides, respond to incidents, earn your rank.",
+  "main": "main.js",
+  "author": "Fan project",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win",
+    "build:nsis": "electron-builder --win nsis",
+    "build:dir": "electron-builder --win dir",
+    "test": "node tests/playtest.js",
+    "publish:win": "electron-builder --win nsis --publish always",
+    "update:check": "electron-builder --win --publish never"
+  },
+  "build": {
+    "appId": "com.fan.alton-towers-ride-rescue",
+    "productName": "Alton Towers - Ride Rescue",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "assets/**/*",
+      "build/icon.ico",
+      "package.json",
+      "!tests/**",
+      "!.agents/**",
+      "!.claude/**",
+      "!.cloud-attachments/**",
+      "!skills-lock.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "portable": {
+      "artifactName": "AltonTowersRideRescue.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "menuCategory": false,
+      "shortcutName": "Alton Towers - Ride Rescue",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerSidebar": "build/installerSidebar.bmp",
+      "uninstallerSidebar": "build/installerSidebar.bmp",
+      "installerHeader": "build/installerHeader.bmp",
+      "artifactName": "AltonTowersRideRescueSetup.exe",
+      "uninstallDisplayName": "Alton Towers - Ride Rescue ${version}",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "RMGamesStudio",
+        "repo": "Alton-Towers-Ride-Rescue",
+        "releaseType": "release"
+      }
+    ]
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "^1.66.1"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}

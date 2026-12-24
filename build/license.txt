@@ -1,0 +1,47 @@
+ALTON TOWERS - RIDE RESCUE
+FAN PROJECT - END USER LICENSE AGREEMENT (EULA)
+Version 1.0.0
+
+
+By installing or playing Alton Towers - Ride Rescue (the "Game"),
+you ("the Player") agree to the terms below.
+
+
+1. WHO MADE THIS GAME
+   This is an unofficial fan project. It is not made by, approved by,
+   or connected to Merlin Entertainments or Alton Towers Resort.
+   Ride names and the park name belong to their owners.
+
+
+2. YOUR LICENSE
+   You may install and play the Game for your own, private, non-commercial fun.
+   You may make one copy for backup and personal use only.
+
+
+3. WHAT YOU MAY NOT DO
+   You may not sell the Game, or charge money to install it or use it.
+   You may not share, upload, or distribute copies of the Game.
+   You may not claim the Game as your own work.
+   You may not edit the Game files and share them as a new product.
+   You may not sell or reuse the images, sounds, or code in another project.
+
+
+4. PROVIDED AS-IS
+   The Game is provided "as is", with no warranty of any kind.
+   It may contain bugs or stop working on some systems.
+   The maker is not liable for any loss of data or damage from using it.
+
+
+5. YOUR SAVE DATA
+   Your career is saved on your computer in a local save file.
+   You can delete it at any time from the Game menu or by removing the save file.
+
+
+6. CHANGES AND TERMINATION
+   Your license ends if you break these terms.
+   The maker may change these terms in later versions of the Game.
+
+
+7. ACCEPTANCE
+   Click I Agree to install the Game. If you do not agree, click Cancel
+   and do not install the Game.
